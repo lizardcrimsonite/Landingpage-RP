@@ -1,0 +1,19 @@
+.about {
+  padding: 4rem 2rem;
+  background-color: var(--color-white);
+  color: var(--color-black);
+  text-align: center;
+
+  h2 {
+    font-size: 2.5rem;
+    color: var(--color-gold);
+    margin-bottom: 1rem;
+  }
+
+  p {
+    max-width: 800px;
+    margin: 0 auto 1rem auto;
+    font-size: 1.2rem;
+    line-height: 1.8;
+  }
+}

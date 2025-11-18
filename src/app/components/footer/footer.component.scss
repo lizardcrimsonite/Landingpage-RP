@@ -1,0 +1,27 @@
+.footer {
+  background-color: var(--color-white);
+  color: var(--color-black);
+  text-align: center;
+  padding: 2rem;
+
+  p {
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+  }
+
+  .social {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+
+    a {
+      color: var(--color-gold);
+      font-weight: bold;
+      text-decoration: none;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+}
